@@ -1,0 +1,1026 @@
+[
+  {
+    "question": "Who built the ark?",
+    "option_a": "Moses",
+    "option_b": "Noah",
+    "option_c": "Abraham",
+    "option_d": "David",
+    "answer": "B"
+  },
+  {
+    "question": "How many books are in the New Testament?",
+    "option_a": "27",
+    "option_b": "39",
+    "option_c": "66",
+    "option_d": "12",
+    "answer": "A"
+  },
+  {
+    "question": "Who was thrown into the lions' den?",
+    "option_a": "Shadrach",
+    "option_b": "Daniel",
+    "option_c": "Elijah",
+    "option_d": "Elisha",
+    "answer": "B"
+  },
+  {
+    "question": "What was Jesus' first miracle?",
+    "option_a": "Walking on water",
+    "option_b": "Healing a blind man",
+    "option_c": "Turning water into wine",
+    "option_d": "Feeding the 5000",
+    "answer": "C"
+  },
+  {
+    "question": "Who betrayed Jesus?",
+    "option_a": "Peter",
+    "option_b": "Judas",
+    "option_c": "Thomas",
+    "option_d": "John",
+    "answer": "B"
+  },
+  {
+    "question": "How many days was Jonah in the belly of the fish?",
+    "option_a": "3",
+    "option_b": "7",
+    "option_c": "40",
+    "option_d": "1",
+    "answer": "A"
+  },
+  {
+    "question": "Who was the first king of Israel?",
+    "option_a": "David",
+    "option_b": "Solomon",
+    "option_c": "Saul",
+    "option_d": "Rehoboam",
+    "answer": "C"
+  },
+  {
+    "question": "What is the last book of the Bible?",
+    "option_a": "Jude",
+    "option_b": "Revelation",
+    "option_c": "Malachi",
+    "option_d": "John",
+    "answer": "B"
+  },
+  {
+    "question": "Who wrote most of the Psalms?",
+    "option_a": "Solomon",
+    "option_b": "David",
+    "option_c": "Moses",
+    "option_d": "Asaph",
+    "answer": "B"
+  },
+  {
+    "question": "How many plagues did God send on Egypt?",
+    "option_a": "7",
+    "option_b": "12",
+    "option_c": "10",
+    "option_d": "40",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the mother of Jesus?",
+    "option_a": "Elizabeth",
+    "option_b": "Mary Magdalene",
+    "option_c": "Mary",
+    "option_d": "Martha",
+    "answer": "C"
+  },
+  {
+    "question": "Which disciple doubted Jesus' resurrection?",
+    "option_a": "Peter",
+    "option_b": "John",
+    "option_c": "Thomas",
+    "option_d": "Andrew",
+    "answer": "C"
+  },
+  {
+    "question": "Who led the Israelites after Moses?",
+    "option_a": "Aaron",
+    "option_b": "Caleb",
+    "option_c": "Joshua",
+    "option_d": "Samuel",
+    "answer": "C"
+  },
+  {
+    "question": "What was the name of the garden where Adam and Eve lived?",
+    "option_a": "Gethsemane",
+    "option_b": "Eden",
+    "option_c": "Paradise",
+    "option_d": "Olivet",
+    "answer": "B"
+  },
+  {
+    "question": "How many commandments did God give Moses?",
+    "option_a": "40",
+    "option_b": "12",
+    "option_c": "7",
+    "option_d": "10",
+    "answer": "D"
+  },
+  {
+    "question": "Who was sold into slavery by his brothers?",
+    "option_a": "Benjamin",
+    "option_b": "Joseph",
+    "option_c": "Judah",
+    "option_d": "Reuben",
+    "answer": "B"
+  },
+  {
+    "question": "What was Paul's original name?",
+    "option_a": "Peter",
+    "option_b": "Stephen",
+    "option_c": "Saul",
+    "option_d": "Silas",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the first martyr?",
+    "option_a": "Paul",
+    "option_b": "Stephen",
+    "option_c": "James",
+    "option_d": "John the Baptist",
+    "answer": "B"
+  },
+  {
+    "question": "How many books are in the Old Testament?",
+    "option_a": "27",
+    "option_b": "39",
+    "option_c": "66",
+    "option_d": "12",
+    "answer": "B"
+  },
+  {
+    "question": "Who wrestled with God?",
+    "option_a": "Moses",
+    "option_b": "Abraham",
+    "option_c": "Jacob",
+    "option_d": "Elijah",
+    "answer": "C"
+  },
+  {
+    "question": "Which king had the famous dream about a statue?",
+    "option_a": "David",
+    "option_b": "Herod",
+    "option_c": "Nebuchadnezzar",
+    "option_d": "Solomon",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the father of John the Baptist?",
+    "option_a": "Zechariah",
+    "option_b": "Simeon",
+    "option_c": "Joseph",
+    "option_d": "Eli",
+    "answer": "A"
+  },
+  {
+    "question": "What did Esau sell his birthright for?",
+    "option_a": "30 pieces of silver",
+    "option_b": "A kiss",
+    "option_c": "A bowl of stew",
+    "option_d": "A coat of many colors",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the first murderer mentioned in the Bible?",
+    "option_a": "Cain",
+    "option_b": "Abel",
+    "option_c": "Samson",
+    "option_d": "David",
+    "answer": "A"
+  },
+  {
+    "question": "How many people were saved on Noah's ark?",
+    "option_a": "2",
+    "option_b": "8",
+    "option_c": "12",
+    "option_d": "40",
+    "answer": "B"
+  },
+  {
+    "question": "Who interpreted Pharaoh's dream?",
+    "option_a": "Moses",
+    "option_b": "Daniel",
+    "option_c": "Joseph",
+    "option_d": "Samuel",
+    "answer": "C"
+  },
+  {
+    "question": "What was Jesus' hometown?",
+    "option_a": "Bethlehem",
+    "option_b": "Jerusalem",
+    "option_c": "Nazareth",
+    "option_d": "Capernaum",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the first disciple Jesus called?",
+    "option_a": "Peter",
+    "option_b": "John",
+    "option_c": "Andrew",
+    "option_d": "James",
+    "answer": "C"
+  },
+  {
+    "question": "What sea did Moses part?",
+    "option_a": "Red Sea",
+    "option_b": "Dead Sea",
+    "option_c": "Sea of Galilee",
+    "option_d": "Mediterranean Sea",
+    "answer": "A"
+  },
+  {
+    "question": "Who wrote the book of Revelation?",
+    "option_a": "Paul",
+    "option_b": "Peter",
+    "option_c": "John",
+    "option_d": "James",
+    "answer": "C"
+  },
+  {
+    "question": "How many wise men visited Jesus?",
+    "option_a": "3",
+    "option_b": "12",
+    "option_c": "4",
+    "option_d": "The Bible doesn't specify",
+    "answer": "D"
+  },
+  {
+    "question": "Who was David's best friend?",
+    "option_a": "Samuel",
+    "option_b": "Jonathan",
+    "option_c": "Solomon",
+    "option_d": "Saul",
+    "answer": "B"
+  },
+  {
+    "question": "What was the name of Jesus' mother's husband?",
+    "option_a": "Joseph",
+    "option_b": "Zechariah",
+    "option_c": "Jacob",
+    "option_d": "Eli",
+    "answer": "A"
+  },
+  {
+    "question": "Who was the disciple that Jesus loved?",
+    "option_a": "Peter",
+    "option_b": "John",
+    "option_c": "James",
+    "option_d": "Thomas",
+    "answer": "B"
+  },
+  {
+    "question": "What did Jesus turn into wine?",
+    "option_a": "Grapes",
+    "option_b": "Water",
+    "option_c": "Vinegar",
+    "option_d": "Oil",
+    "answer": "B"
+  },
+  {
+    "question": "Who denied Jesus three times?",
+    "option_a": "Judas",
+    "option_b": "Thomas",
+    "option_c": "Peter",
+    "option_d": "John",
+    "answer": "C"
+  },
+  {
+    "question": "How many days was Lazarus dead before Jesus raised him?",
+    "option_a": "1",
+    "option_b": "3",
+    "option_c": "7",
+    "option_d": "4",
+    "answer": "D"
+  },
+  {
+    "question": "Who was the first woman?",
+    "option_a": "Sarah",
+    "option_b": "Rebecca",
+    "option_c": "Eve",
+    "option_d": "Rachel",
+    "answer": "C"
+  },
+  {
+    "question": "What was the forbidden fruit?",
+    "option_a": "Apple",
+    "option_b": "Fig",
+    "option_c": "Grape",
+    "option_d": "The Bible doesn't specify",
+    "answer": "D"
+  },
+  {
+    "question": "Who built the temple in Jerusalem?",
+    "option_a": "David",
+    "option_b": "Solomon",
+    "option_c": "Herod",
+    "option_d": "Nehemiah",
+    "answer": "B"
+  },
+  {
+    "question": "What was Jesus' occupation before his ministry?",
+    "option_a": "Fisherman",
+    "option_b": "Shepherd",
+    "option_c": "Carpenter",
+    "option_d": "Rabbi",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the father of Isaac?",
+    "option_a": "Noah",
+    "option_b": "Abraham",
+    "option_c": "Jacob",
+    "option_d": "Joseph",
+    "answer": "B"
+  },
+  {
+    "question": "Who was the first high priest of Israel?",
+    "option_a": "Moses",
+    "option_b": "Aaron",
+    "option_c": "Joshua",
+    "option_d": "Samuel",
+    "answer": "B"
+  },
+  {
+    "question": "What river was Jesus baptized in?",
+    "option_a": "Nile",
+    "option_b": "Jordan",
+    "option_c": "Euphrates",
+    "option_d": "Tigris",
+    "answer": "B"
+  },
+  {
+    "question": "Who baptized Jesus?",
+    "option_a": "John the Baptist",
+    "option_b": "Peter",
+    "option_c": "Andrew",
+    "option_d": "James",
+    "answer": "A"
+  },
+  {
+    "question": "How many books did Moses write?",
+    "option_a": "1",
+    "option_b": "3",
+    "option_c": "5",
+    "option_d": "7",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the wisest king of Israel?",
+    "option_a": "David",
+    "option_b": "Solomon",
+    "option_c": "Hezekiah",
+    "option_d": "Josiah",
+    "answer": "B"
+  },
+  {
+    "question": "Who was swallowed by a great fish?",
+    "option_a": "Jonah",
+    "option_b": "Daniel",
+    "option_c": "Peter",
+    "option_d": "Paul",
+    "answer": "A"
+  },
+  {
+    "question": "What was the name of John the Baptist's mother?",
+    "option_a": "Elizabeth",
+    "option_b": "Mary",
+    "option_c": "Hannah",
+    "option_d": "Ruth",
+    "answer": "A"
+  },
+  {
+    "question": "Who was the first judge of Israel?",
+    "option_a": "Gideon",
+    "option_b": "Samson",
+    "option_c": "Othniel",
+    "option_d": "Deborah",
+    "answer": "C"
+  },
+  {
+    "question": "What is the shortest verse in the Bible?",
+    "option_a": "God is love",
+    "option_b": "Pray without ceasing",
+    "option_c": "Jesus wept",
+    "option_d": "Rejoice always",
+    "answer": "C"
+  },
+  {
+    "question": "How many sons did Jacob have?",
+    "option_a": "7",
+    "option_b": "10",
+    "option_c": "12",
+    "option_d": "14",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the oldest person in the Bible?",
+    "option_a": "Adam",
+    "option_b": "Noah",
+    "option_c": "Abraham",
+    "option_d": "Methuselah",
+    "answer": "D"
+  },
+  {
+    "question": "What is the first book of the New Testament?",
+    "option_a": "Mark",
+    "option_b": "John",
+    "option_c": "Matthew",
+    "option_d": "Luke",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the prophet that confronted King David about his sin with Bathsheba?",
+    "option_a": "Elijah",
+    "option_b": "Nathan",
+    "option_c": "Isaiah",
+    "option_d": "Jeremiah",
+    "answer": "B"
+  },
+  {
+  "question": "What is the longest book in the Bible?",
+  "option_a": "Genesis",
+  "option_b": "Psalms",
+  "option_c": "Isaiah",
+  "option_d": "Jeremiah",
+  "answer": "B"
+  },
+  {
+    "question": "How many chapters are in the book of Psalms?",
+    "option_a": "148",
+    "option_b": "149",
+    "option_c": "150",
+    "option_d": "151",
+    "answer": "C"
+  },
+  {
+    "question": "Who wrote most of the Psalms?",
+    "option_a": "Solomon",
+    "option_b": "Moses",
+    "option_c": "David",
+    "option_d": "Asaph",
+    "answer": "C"
+  },
+  {
+    "question": "What is the middle book of the Bible?",
+    "option_a": "Psalms",
+    "option_b": "Proverbs",
+    "option_c": "Ecclesiastes",
+    "option_d": "Song of Songs",
+    "answer": "A"
+  },
+  {
+    "question": "What does 'Gospel' mean?",
+    "option_a": "Good story",
+    "option_b": "Good news",
+    "option_c": "God's word",
+    "option_d": "Great message",
+    "answer": "B"
+  },
+  {
+    "question": "How many Gospels are there?",
+    "option_a": "3",
+    "option_b": "4",
+    "option_c": "5",
+    "option_d": "6",
+    "answer": "B"
+  },
+  {
+    "question": "Which Gospel was written by a doctor?",
+    "option_a": "Matthew",
+    "option_b": "Mark",
+    "option_c": "Luke",
+    "option_d": "John",
+    "answer": "C"
+  },
+  {
+    "question": "Which Gospel begins with 'In the beginning was the Word'?",
+    "option_a": "Matthew",
+    "option_b": "Mark",
+    "option_c": "Luke",
+    "option_d": "John",
+    "answer": "D"
+  },
+  {
+    "question": "Who wrote the book of Acts?",
+    "option_a": "Paul",
+    "option_b": "Peter",
+    "option_c": "Luke",
+    "option_d": "John",
+    "answer": "C"
+  },
+  {
+    "question": "What does 'Christ' mean?",
+    "option_a": "Savior",
+    "option_b": "Lord",
+    "option_c": "Anointed One",
+    "option_d": "King",
+    "answer": "C"
+  },
+  {
+    "question": "What does 'Emmanuel' mean?",
+    "option_a": "God saves",
+    "option_b": "God with us",
+    "option_c": "God is good",
+    "option_d": "God is love",
+    "answer": "B"
+  },
+  {
+    "question": "What does 'Jesus' mean?",
+    "option_a": "God with us",
+    "option_b": "The Lord saves",
+    "option_c": "Anointed One",
+    "option_d": "Son of God",
+    "answer": "B"
+  },
+  {
+    "question": "Who was known as 'the beloved disciple'?",
+    "option_a": "Peter",
+    "option_b": "James",
+    "option_c": "John",
+    "option_d": "Andrew",
+    "answer": "C"
+  },
+  {
+    "question": "Which disciple was called 'the Rock'?",
+    "option_a": "James",
+    "option_b": "John",
+    "option_c": "Peter",
+    "option_d": "Andrew",
+    "answer": "C"
+  },
+  {
+    "question": "What was Matthew's other name?",
+    "option_a": "Bartholomew",
+    "option_b": "Levi",
+    "option_c": "Thaddeus",
+    "option_d": "Simon",
+    "answer": "B"
+  },
+  {
+    "question": "Which disciple doubted Jesus' resurrection until he saw him?",
+    "option_a": "Peter",
+    "option_b": "Thomas",
+    "option_c": "Philip",
+    "option_d": "Bartholomew",
+    "answer": "B"
+  },
+  {
+    "question": "Who was the mother of John the Baptist?",
+    "option_a": "Mary",
+    "option_b": "Martha",
+    "option_c": "Elizabeth",
+    "option_d": "Anna",
+    "answer": "C"
+  },
+  {
+    "question": "Who was the father of John the Baptist?",
+    "option_a": "Joseph",
+    "option_b": "Zacharias",
+    "option_c": "Simeon",
+    "option_d": "Aaron",
+    "answer": "B"
+  },
+  {
+    "question": "What did John the Baptist eat in the wilderness?",
+    "option_a": "Fish and bread",
+    "option_b": "Locusts and wild honey",
+    "option_c": "Fruits and vegetables",
+    "option_d": "Manna from heaven",
+    "answer": "B"
+  },
+  {
+    "question": "Who was the high priest when Jesus was crucified?",
+    "option_a": "Annas",
+    "option_b": "Caiaphas",
+    "option_c": "Zacharias",
+    "option_d": "Eli",
+    "answer": "B"
+  },
+  {
+    "question": "How many pieces of silver did Judas receive for betraying Jesus?",
+    "option_a": "20",
+    "option_b": "25",
+    "option_c": "30",
+    "option_d": "40",
+    "answer": "C"
+  },
+  {
+    "question": "What happened to Judas after he betrayed Jesus?",
+    "option_a": "He was forgiven",
+    "option_b": "He hanged himself",
+    "option_c": "He fled the country",
+    "option_d": "He became a missionary",
+    "answer": "B"
+  },
+  {
+    "question": "Who was released instead of Jesus?",
+    "option_a": "Barabbas",
+    "option_b": "Barnabas",
+    "option_c": "Bartholomew",
+    "option_d": "Barsabbas",
+    "answer": "A"
+  },
+  {
+    "question": "What was written above Jesus on the cross?",
+    "option_a": "This is Jesus",
+    "option_b": "King of the Jews",
+    "option_c": "Jesus of Nazareth, King of the Jews",
+    "option_d": "The Son of God",
+    "answer": "C"
+  },
+  {
+    "question": "How many criminals were crucified with Jesus?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "3",
+    "option_d": "4",
+    "answer": "B"
+  },
+  {
+    "question": "Which criminal asked Jesus to remember him?",
+    "option_a": "The one on his left",
+    "option_b": "The one on his right",
+    "option_c": "Both of them",
+    "option_d": "Neither of them",
+    "answer": "B"
+  },
+  {
+    "question": "What did the soldiers do with Jesus' clothes?",
+    "option_a": "Burned them",
+    "option_b": "Gave them to his mother",
+    "option_c": "Cast lots for them",
+    "option_d": "Threw them away",
+    "answer": "C"
+  },
+  {
+    "question": "Who took care of Jesus' mother after his death?",
+    "option_a": "Peter",
+    "option_b": "James",
+    "option_c": "John",
+    "option_d": "Joseph of Arimathea",
+    "answer": "C"
+  },
+  {
+    "question": "What spices did the women bring to anoint Jesus' body?",
+    "option_a": "Myrrh and aloes",
+    "option_b": "Frankincense and myrrh",
+    "option_c": "Spices and ointments",
+    "option_d": "Cinnamon and cassia",
+    "answer": "C"
+  },
+  {
+    "question": "Who rolled away the stone from Jesus' tomb?",
+    "option_a": "The disciples",
+    "option_b": "Joseph of Arimathea",
+    "option_c": "An angel",
+    "option_d": "The women",
+    "answer": "C"
+  },
+  {
+    "question": "How many angels were at Jesus' tomb?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "3",
+    "option_d": "Many",
+    "answer": "B"
+  },
+  {
+    "question": "On the road to Emmaus, how many disciples walked with Jesus?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "3",
+    "option_d": "4",
+    "answer": "B"
+  },
+  {
+    "question": "When did the disciples on the road to Emmaus recognize Jesus?",
+    "option_a": "When he spoke",
+    "option_b": "When he walked with them",
+    "option_c": "When he broke bread",
+    "option_d": "When he prayed",
+    "answer": "C"
+  },
+  {
+    "question": "What did Jesus eat with his disciples after his resurrection?",
+    "option_a": "Bread and wine",
+    "option_b": "Fish and honeycomb",
+    "option_c": "Fruits and vegetables",
+    "option_d": "Meat and bread",
+    "answer": "B"
+  },
+  {
+    "question": "What was Jesus' final command to his disciples?",
+    "option_a": "Love one another",
+    "option_b": "Go and make disciples",
+    "option_c": "Wait in Jerusalem",
+    "option_d": "Pray always",
+    "answer": "B"
+  },
+  {
+    "question": "How many people saw Jesus ascend to heaven?",
+    "option_a": "The 11 disciples",
+    "option_b": "The 12 disciples",
+    "option_c": "About 500 people",
+    "option_d": "Only the women",
+    "answer": "A"
+  },
+  {
+    "question": "What was the name of the place where the disciples waited for the Holy Spirit?",
+    "option_a": "The temple",
+    "option_b": "The upper room",
+    "option_c": "The garden",
+    "option_d": "The synagogue",
+    "answer": "B"
+  },
+  {
+    "question": "What sound was heard when the Holy Spirit came?",
+    "option_a": "Thunder",
+    "option_b": "A rushing wind",
+    "option_c": "A voice from heaven",
+    "option_d": "Music",
+    "answer": "B"
+  },
+  {
+    "question": "What appeared above the disciples' heads at Pentecost?",
+    "option_a": "Doves",
+    "option_b": "Clouds",
+    "option_c": "Tongues of fire",
+    "option_d": "Angels",
+    "answer": "C"
+  },
+  {
+    "question": "How many people were added to the church on the day of Pentecost?",
+    "option_a": "3000",
+    "option_b": "2000",
+    "option_c": "4000",
+    "option_d": "5000",
+    "answer": "A"
+  },
+  {
+    "question": "Who preached the first sermon after Pentecost?",
+    "option_a": "John",
+    "option_b": "James",
+    "option_c": "Peter",
+    "option_d": "Paul",
+    "answer": "C"
+  },
+  {
+    "question": "What was the name of the lame man healed by Peter and John?",
+    "option_a": "Barnabas",
+    "option_b": "The Bible doesn't say",
+    "option_c": "Lazarus",
+    "option_d": "Bartimaeus",
+    "answer": "B"
+  },
+  {
+    "question": "Who lied about the price of their land and died?",
+    "option_a": "Ananias and Sapphira",
+    "option_b": "Aquila and Priscilla",
+    "option_c": "Barnabas and Mark",
+    "option_d": "Paul and Silas",
+    "answer": "A"
+  },
+  {
+    "question": "What was Stephen's occupation before becoming a deacon?",
+    "option_a": "Teacher",
+    "option_b": "Fisherman",
+    "option_c": "The Bible doesn't say",
+    "option_d": "Tax collector",
+    "answer": "C"
+  },
+  {
+    "question": "Who held the coats of those who stoned Stephen?",
+    "option_a": "Paul (Saul)",
+    "option_b": "Peter",
+    "option_c": "John",
+    "option_d": "James",
+    "answer": "A"
+  },
+  {
+    "question": "What were Stephen's last words?",
+    "option_a": "Forgive them",
+    "option_b": "Lord, receive my spirit",
+    "option_c": "Into your hands I commit my spirit",
+    "option_d": "It is finished",
+    "answer": "B"
+  },
+  {
+    "question": "Who baptized the Ethiopian eunuch?",
+    "option_a": "Peter",
+    "option_b": "Paul",
+    "option_c": "Philip",
+    "option_d": "John",
+    "answer": "C"
+  },
+  {
+    "question": "What book was the Ethiopian eunuch reading?",
+    "option_a": "Psalms",
+    "option_b": "Jeremiah",
+    "option_c": "Isaiah",
+    "option_d": "Ezekiel",
+    "answer": "C"
+  },
+  {
+    "question": "Who had a vision of a sheet with animals?",
+    "option_a": "Paul",
+    "option_b": "Peter",
+    "option_c": "John",
+    "option_d": "James",
+    "answer": "B"
+  },
+  {
+    "question": "What was the name of the Roman centurion who called for Peter?",
+    "option_a": "Julius",
+    "option_b": "Cornelius",
+    "option_c": "Marcus",
+    "option_d": "Claudius",
+    "answer": "B"
+  },
+  {
+    "question": "Where was the church first called 'Christians'?",
+    "option_a": "Jerusalem",
+    "option_b": "Antioch",
+    "option_c": "Rome",
+    "option_d": "Damascus",
+    "answer": "B"
+  },
+  {
+    "question": "Who was Barnabas' cousin?",
+    "option_a": "Paul",
+    "option_b": "Silas",
+    "option_c": "Mark",
+    "option_d": "Timothy",
+    "answer": "C"
+  },
+  {
+    "question": "On which island was Paul shipwrecked?",
+    "option_a": "Cyprus",
+    "option_b": "Crete",
+    "option_c": "Malta",
+    "option_d": "Sicily",
+    "answer": "C"
+  },
+  {
+    "question": "What bit Paul on the island of Malta?",
+    "option_a": "A spider",
+    "option_b": "A snake",
+    "option_c": "A scorpion",
+    "option_d": "A wild animal",
+    "answer": "B"
+  },
+  {
+    "question": "How long was Paul imprisoned in Rome?",
+    "option_a": "2 year",
+    "option_b": "1 years",
+    "option_c": "3 years",
+    "option_d": "4 years",
+    "answer": "A"
+  },
+  {
+    "question": "Who was Paul's young helper and companion?",
+    "option_a": "Titus",
+    "option_b": "Timothy",
+    "option_c": "Silas",
+    "option_d": "Luke",
+    "answer": "B"
+  },
+  {
+    "question": "What was Timothy's mother's name?",
+    "option_a": "Eunice",
+    "option_b": "Lois",
+    "option_c": "Priscilla",
+    "option_d": "Lydia",
+    "answer": "A"
+  },
+  {
+    "question": "What was Timothy's grandmother's name?",
+    "option_a": "Eunice",
+    "option_b": "Lois",
+    "option_c": "Priscilla",
+    "option_d": "Lydia",
+    "answer": "B"
+  },
+  {
+    "question": "Who was the first Christian convert in Europe?",
+    "option_a": "Priscilla",
+    "option_b": "Lydia",
+    "option_c": "Dorcas",
+    "option_d": "Phoebe",
+    "answer": "B"
+  },
+  {
+    "question": "What was Lydia's occupation?",
+    "option_a": "Tentmaker",
+    "option_b": "Seller of purple",
+    "option_c": "Teacher",
+    "option_d": "Healer",
+    "answer": "B"
+  },
+  {
+    "question": "In which city did Lydia live?",
+    "option_a": "Corinth",
+    "option_b": "Ephesus",
+    "option_c": "Philippi",
+    "option_d": "Thessalonica",
+    "answer": "C"
+  },
+  {
+    "question": "What is the shortest verse in the Bible?",
+    "option_a": "God is love",
+    "option_b": "Jesus wept",
+    "option_c": "Pray always",
+    "option_d": "Be strong",
+    "answer": "B"
+  },
+  {
+    "question": "Who was the oldest man in the Bible?",
+    "option_a": "Adam",
+    "option_b": "Noah",
+    "option_c": "Methuselah",
+    "option_d": "Abraham",
+    "answer": "C"
+  },
+  {
+    "question": "How old was Methuselah when he died?",
+    "option_a": "969 years",
+    "option_b": "950 years",
+    "option_c": "930 years",
+    "option_d": "900 years",
+    "answer": "A"
+  },
+  {
+    "question": "What did God tell Noah to build the ark out of?",
+    "option_a": "Cedar wood",
+    "option_b": "Oak wood",
+    "option_c": "Gopher wood",
+    "option_d": "Pine wood",
+    "answer": "C"
+  },
+  {
+    "question": "How long was Noah's ark?",
+    "option_a": "200 cubits",
+    "option_b": "250 cubits",
+    "option_c": "300 cubits",
+    "option_d": "400 cubits",
+    "answer": "C"
+  },
+  {
+    "question": "How many of each clean animal did Noah take into the ark?",
+    "option_a": "Two",
+    "option_b": "Seven",
+    "option_c": "Ten",
+    "option_d": "Twelve",
+    "answer": "B"
+  },
+  {
+    "question": "How long did it rain during the flood?",
+    "option_a": "30 days and nights",
+    "option_b": "40 days and nights",
+    "option_c": "50 days and nights",
+    "option_d": "60 days and nights",
+    "answer": "B"
+  },
+  {
+    "question": "What bird did Noah first send out from the ark?",
+    "option_a": "A dove",
+    "option_b": "A raven",
+    "option_c": "An eagle",
+    "option_d": "A sparrow",
+    "answer": "B"
+  },
+  {
+    "question": "What did the dove bring back to Noah?",
+    "option_a": "A flower",
+    "option_b": "A twig",
+    "option_c": "An olive leaf",
+    "option_d": "A fruit",
+    "answer": "C"
+  },
+  {
+    "question": "What sign did God give Noah that He would never flood the earth again?",
+    "option_a": "A star",
+    "option_b": "A rainbow",
+    "option_c": "A cloud",
+    "option_d": "Thunder",
+    "answer": "B"
+  },
+  {
+    "question": "What was the Tower of Babel built out of?",
+    "option_a": "Stone and mortar",
+    "option_b": "Wood and nails",
+    "option_c": "Brick and tar",
+    "option_d": "Clay and straw",
+    "answer": "C"
+  },
+  {
+    "question": "Why did God confuse the languages at Babel?",
+    "option_a": "The people were evil",
+    "option_b": "They tried to build a tower to heaven",
+    "option_c": "They forgot about God",
+    "option_d": "They were fighting",
+    "answer": "B"
+  }
+]
